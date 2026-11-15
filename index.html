@@ -180,6 +180,53 @@ footer{color:var(--muted);font-size:12px;border-top:1px solid var(--line);paddin
 .bookpager{display:flex;justify-content:space-between;gap:12px;margin-top:24px;flex-wrap:wrap}
 .bookpager a{text-decoration:none;color:var(--ink)}
 .grp{font-size:11px;color:var(--muted)}
+/* practice table */
+#pq{width:100%;padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:var(--sheet);color:var(--ink);font:16px var(--ui);margin-bottom:12px}
+#pdet{border:1px solid var(--line);border-radius:10px;background:var(--sheet);padding:0 14px;margin-bottom:4px}
+#pdet summary{cursor:pointer;padding:10px 0;font-weight:600}
+#pdet summary span{font-weight:400;color:var(--muted);font-size:13px}
+#pdet[open] summary{border-bottom:1px solid var(--line);margin-bottom:12px}
+#pctl{padding-bottom:6px}
+.pgrp{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:8px}
+.plab{flex:none;width:92px;font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.phint{font-size:12px;color:var(--muted)}
+.pacts{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 4px}
+.pacts .psp{flex:1}
+.pacts .btn:disabled{opacity:.45;cursor:default}
+.pmsg{min-height:1.4em;margin:0 0 8px;font-size:13px;color:var(--rec)}
+.twrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.ptable{width:100%;min-width:0;border-collapse:collapse;font-size:14px}
+.ptable th{position:relative;text-align:left;padding:0;background:var(--sheet);border-bottom:2px solid var(--line);font-size:12px;white-space:nowrap}
+.ptable th.c-done{padding:8px 10px;color:var(--muted);font-weight:600}
+.thb{display:flex;align-items:center;gap:6px;width:100%;padding:9px 10px;border:0;background:none;cursor:pointer;font-weight:600;color:var(--muted)}
+.thb:hover{color:var(--ink)}
+.thb .arr{font-size:10px;opacity:.55}
+.ptable th[aria-sort="ascending"] .thb,.ptable th[aria-sort="descending"] .thb{color:var(--tekhelet)}
+.ptable th[aria-sort="ascending"] .arr,.ptable th[aria-sort="descending"] .arr{opacity:1}
+.ptable td{padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:middle;background:var(--sheet);color:var(--ink)}
+.ptable tr:last-child td{border-bottom:0}
+.ptable td.c-done,.ptable th.c-done{width:44px;text-align:center}
+.ptable td.c-play{width:40px;padding-inline:4px}
+.ptable input[type=checkbox]{width:22px;height:22px;accent-color:var(--tekhelet);cursor:pointer;margin:0;vertical-align:middle}
+.ptable th{text-transform:none;letter-spacing:0}
+.ptable .c-type,.ptable .c-root,.ptable .c-ch{width:1%}
+.ptable td.c-he a{font-size:20px;font-weight:500;color:var(--ink);text-decoration:none}
+.ptable td.c-he a:hover{color:var(--tekhelet);text-decoration:underline}
+.ptable td.c-en{font-weight:500;min-width:150px}
+.ptable td.c-det{color:var(--muted);font-size:13px;min-width:150px}
+.ptable td.c-ch,.ptable td.c-root{white-space:nowrap}
+.ptable tr.done td{background:transparent;color:var(--muted);border-bottom-color:transparent}
+.ptable tr.done td:not(.c-done){opacity:.45}
+.ptable tr.done td.c-he a{font-weight:400;color:var(--muted)}
+.ptable tr.done td.c-en{font-weight:400}
+.ptable tr.done .ktag{border-color:var(--line);color:var(--muted)}
+.ptable td.cov{background:repeating-linear-gradient(135deg,var(--sheet),var(--sheet) 6px,var(--paper) 6px,var(--paper) 12px)}
+.peekb{border:1px dashed var(--line);border-radius:6px;background:var(--sheet);color:var(--muted);font-size:12px;padding:2px 10px;cursor:pointer}
+.peekb:hover{color:var(--ink);border-color:var(--tekhelet)}
+.pempty{text-align:center;color:var(--muted);padding:28px 10px!important}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:640px){.ptable .c-type,.ptable .c-root,.ptable .c-ch{width:auto}.ptable td{padding:7px 6px}.thb{padding:9px 6px}.ptable td.c-done,.ptable th.c-done{width:36px;padding-inline:6px}.ptable td.c-he a{font-size:18px}.plab{width:100%}.pacts .psp{display:none}.pacts b{width:100%}.ptable td.c-en{min-width:96px}}
+
 
 @media (max-width:640px){
   .top{flex-wrap:wrap;gap:10px}
@@ -218,7 +265,7 @@ footer{color:var(--muted);font-size:12px;border-top:1px solid var(--line);paddin
       </div>
     </div>
     <nav id="nav">
-      <a href="#verbs">Verbs</a><a href="#nouns">Nouns</a><a href="#adjectives">Adjectives</a><a href="#adverbs">Adverbs</a><a href="#prepositions">Prepositions</a><a href="#pronouns">Pronouns</a><a href="#questions">Questions</a><a href="#phrases">Phrases</a><a href="#numbers">Numbers &amp; time</a><a href="#book">From the workbook</a><a href="#reading">Recorded texts</a>
+      <a href="#verbs">Verbs</a><a href="#nouns">Nouns</a><a href="#adjectives">Adjectives</a><a href="#adverbs">Adverbs</a><a href="#prepositions">Prepositions</a><a href="#pronouns">Pronouns</a><a href="#questions">Questions</a><a href="#phrases">Phrases</a><a href="#numbers">Numbers &amp; time</a><a href="#book">From the workbook</a><a href="#practice">Practice</a><a href="#reading">Recorded texts</a>
     </nav>
   </div>
 </header>
@@ -692,12 +739,215 @@ function viewHome(){
    <a href="#phrases"><span class="he">ביטויים</span><b>Expressions &amp; phrases</b><small>${c('phrases')} greetings, wishes and set phrases</small></a>
    <a href="#numbers"><span class="he">מספרים וזמן</span><b>Numbers &amp; time</b><small>${c('numbers')} numbers, days and time words</small></a>
    <a href="#book"><span class="he">בראש ובראשונה</span><b>From the workbook</b><small>${(DATA.book||[]).length} chapters, words in the book’s order</small></a>
+   <a href="#practice"><span class="he">תרגול</span><b>Practice</b><small>Tick off the words you know and keep the hard ones on top</small></a>
    <a href="#reading"><span class="he">טקסטים מוקלטים</span><b>Recorded texts</b><small>${DATA.texts.length} themed sets, ${DATA.sentences.length} recorded sentences</small></a>
   </div>
   <div class="legend"><span>${recBtn('',true).replace('data-rec=""','disabled')} Native-speaker recording</span><span>${sayBtn('',true).replace('data-say=""','disabled')} Synthesized voice</span><span>${rootChip('כ-ת-ב')} Root (tap to see the word family)</span></div>`;
 }
 function updateFoot(){
   $('#foot').innerHTML = `Word recordings: Lingua Libre speakers on Wikimedia Commons. Sentence recordings: Tatoeba contributors. Both CC-licensed. ${settings.engine==='phonikud' ? 'Synthesized audio: <b>Phonikud</b>, an open-source Hebrew voice (huggingface.co/spaces/Phonikud/phonikud-tts), with your device voice as backup. Change it under Voice at the top.' : `Synthesized audio uses your device’s Hebrew voice${voice?` (<b>${esc(voice.name)}</b> – change it under Voice at the top)`: voicesReady ? ' – <b>none found on this device</b>; see Voice at the top':''}.`}`;
+}
+
+/* practice: one table of every word, with ticks saved on this device */
+const PKEY = 'milim.practice';
+const PTYPES = [['verb','Verbs','verb','verb'],['noun','Nouns','noun','noun'],['adjective','Adjectives','adj','adjective'],['adverb','Adverbs & particles','adv','adverb'],['preposition','Prepositions','prep','preposition'],
+                ['pronoun','Pronouns','pron','pronoun'],['question','Questions','question','question'],['expression','Expressions','phrase','expression'],['number','Numbers & time','number','number / time']];
+const PTYPE = Object.fromEntries(PTYPES.map((t,i)=>[t[0],{label:t[1],k:t[2],one:t[3],i}]));
+const PCOLS = [['he','Hebrew'],['tr','Pronunciation'],['en','Meaning'],['type','Type'],['det','Details'],['root','Root'],['ch','Chapter']];
+const PCOVER = ['he','tr','en'];
+let P = {done:{}, src:'all', chs:[], types:[], status:'all', q:'', sort:null, dir:1, hide:null, cover:[]};
+try { Object.assign(P, JSON.parse(localStorage.getItem(PKEY)||'{}')); } catch(e){}
+if(!P.hide) P.hide = innerWidth < 700 ? ['tr','det','root','type','ch'] : [];
+if(P.open==null) P.open = innerWidth >= 700;
+if(!P.done || typeof P.done!=='object') P.done = {};
+function savePractice(){ try { localStorage.setItem(PKEY, JSON.stringify(P)); return true; } catch(e){ return false; } }
+const PEXTRA = {'את':['et','(marks a definite direct object: אני רואה את הבית)'], 'אפ':['af','not a single… (אף מילה = not a word)']};   // keys are normHe() forms
+let pItems = null, pMsg = '', pAsk = false; const pPeek = new Set();
+function chLabel(i){ return (DATA.book[i]||{}).code || ''; }
+function buildPractice(){
+  if(pItems) return pItems;
+  const B = DATA.book||[], chOf = {}, extra = [];
+  const loose = s => normHe(s).replace(/[וי]/g,'');
+  const put = (id, i) => { (chOf[id] = chOf[id]||[]); if(!chOf[id].includes(i)) chOf[id].push(i); };
+  B.forEach((c,i) => c.secs.forEach(s => s.items.forEach(it => {
+    const e = entries[it.id]; if(!e) return;
+    if(e.kind!=='pronouns'){ put(e.id, i); return; }
+    const head = it.he.split(/[,(]| = /)[0].replace(/[?!."]/g,'').trim(), h = normHe(head), all = e.items.concat(e.extra||[]);
+    const m = all.find(x=>normHe(x[0])===h) || (loose(head).length>=3 && all.find(x=>loose(x[0])===loose(head))) || all.find(x=>h.startsWith(normHe(x[0])+' '));
+    if(m) put(e.id+':'+normHe(m[0]), i);
+    else { const id = e.id+':'+h; if(!chOf[id]) extra.push({id, he:head, plain:strip(head), tr:PEXTRA[h] ? PEXTRA[h][0] : '', en:PEXTRA[h] ? PEXTRA[h][1] : e.title, kind:'pronoun', det:e.title, root:'', link:e.id, say:head}); put(id, i); }
+  })));
+  const det = e => {
+    if(e.kind==='verb'){ const pr = (e.conj && e.conj.present) || []; return [e.binyan, pr.filter(Boolean).map(f=>f[0]).join(', ')].filter(Boolean).join(' · '); }
+    if(e.kind==='noun') return (e.gender==='m'?'masc.':'fem.') + (e.plural ? ' · pl. '+e.plural : '');
+    if(e.kind==='adjective') return (e.forms||[]).slice(1).map(f=>f[0]).join(', ');
+    if(e.kind==='preposition') return (e.forms||[]).slice(0,4).map(f=>f[0]).join(', ') + ((e.forms||[]).length>4 ? '…' : '');
+    return e.group || '';
+  };
+  const items = [];
+  ['verbs','nouns','adjectives','adverbs','prepositions'].forEach(k => list[k].forEach(e => items.push({id:e.id, he:e.he, plain:e.plain, tr:e.tr, en:e.en.join(', '), kind:e.kind, det:det(e), root:e.root||'', link:e.id, rec:e.rec})));
+  list.pronouns.forEach(g => g.items.concat(g.extra||[]).forEach(x => items.push({id:g.id+':'+normHe(x[0]), he:x[0], plain:strip(x[0]), tr:x[1], en:x[2], kind:'pronoun', det:g.title, root:'', link:g.id, say:x[0]})));
+  extra.forEach(x => items.push(x));
+  ['questions','phrases','numbers'].forEach(k => (DATA[k]||[]).forEach(e => items.push({id:e.id, he:e.he, plain:e.plain, tr:e.tr, en:e.en.join(', '), kind:e.kind, det:det(e), root:e.root||'', link:e.id, rec:e.rec})));
+  const seen = new Set();
+  pItems = items.filter(it => !seen.has(it.id) && seen.add(it.id));
+  pItems.forEach((it,i) => { it.chs = (chOf[it.id]||[]).sort((a,b)=>a-b); it.n = i; it.sortHe = normHe(it.he); });
+  return pItems;
+}
+function pCmp(a, b){
+  const s = P.sort;
+  if(s==='he') return a.sortHe.localeCompare(b.sortHe, 'he');
+  if(s==='type') return PTYPE[a.kind].i - PTYPE[b.kind].i;
+  if(s==='ch') return (a.chs.length ? a.chs[0] : 999) - (b.chs.length ? b.chs[0] : 999);
+  const x = (a[s]||'').toLowerCase(), y = (b[s]||'').toLowerCase();
+  if(!x !== !y) return x ? -1 : 1;   // empty values last
+  return x.localeCompare(y, s==='root'||s==='det' ? 'he' : 'en');
+}
+function pRows(){
+  const q = P.q.trim(), qh = /[֐-׿]/.test(q) ? normHe(q) : null, ql = q.toLowerCase();
+  const rows = buildPractice().filter(it =>
+    (P.src==='all' || (P.src==='book') === (it.chs.length>0)) &&
+    (!P.chs.length || it.chs.some(c=>P.chs.includes(c))) &&
+    (!P.types.length || P.types.includes(it.kind)) &&
+    (P.status==='all' || (P.status==='done') === !!P.done[it.id]) &&
+    (!q || (qh ? it.sortHe.includes(qh) : (it.en+' '+it.tr).toLowerCase().includes(ql))));
+  rows.sort((a,b) => (!!P.done[a.id] - !!P.done[b.id]) || (P.sort ? P.dir * pCmp(a,b) : 0) || a.n - b.n);
+  return rows;
+}
+function pCell(it, col){
+  if(col==='he') return `<a class="he" href="#w-${esc(it.link)}">${esc(it.he)}</a>`;
+  if(col==='tr') return `<span class="tr">${esc(it.tr)}</span>`;
+  if(col==='en') return esc(it.en).replace(/[\u0590-\u05FF](?:[\u0590-\u05FF ]*[\u0590-\u05FF])?/g, m => `<span class="he">${m}</span>`);
+  if(col==='type') return `<span class="ktag k-${PTYPE[it.kind].k}">${esc(PTYPE[it.kind].one)}</span>`;
+  if(col==='det') return esc(it.det).replace(/[\u0590-\u05FF](?:[\u0590-\u05FF ,…־]*[\u0590-\u05FF…])?/g, m => `<span class="he">${m}</span>`);
+  if(col==='root') return it.root ? `<span class="he">${esc(it.root)}</span>` : '';
+  return `<span class="he">${esc(it.chs.map(chLabel).join(', '))}</span>`;
+}
+function pText(it, col){ return col==='type' ? PTYPE[it.kind].one : col==='ch' ? it.chs.map(chLabel).join(', ') : (it[col]||''); }
+function renderPTable(){
+  const rows = pRows(), cols = PCOLS.filter(c=>!P.hide.includes(c[0]));
+  $('#phead').innerHTML = `<tr><th class="c-done" scope="col">Done</th><th class="c-play" scope="col"><span class="vh">Listen</span></th>${cols.map(([k,l]) =>
+    `<th scope="col" aria-sort="${P.sort===k ? (P.dir>0?'ascending':'descending') : 'none'}"><button class="thb" data-sort="${k}" title="Sort by ${l.toLowerCase()}">${l}<span class="arr">${P.sort===k ? (P.dir>0?'▲':'▼') : '↕'}</span></button></th>`).join('')}</tr>`;
+  $('#pbody').innerHTML = rows.map(it => { const d = !!P.done[it.id];
+    return `<tr class="${d?'done':''}"><td class="c-done"><input type="checkbox" data-id="${esc(it.id)}"${d?' checked':''} aria-label="Done: ${esc(it.plain)}"></td><td class="c-play">${it.say ? sayBtn(it.say,true) : it.rec ? recBtn(it.rec,true,it.he||it.plain) : wordBtn(it.plain,true,it.he||it.plain)}</td>${cols.map(([k]) =>
+      (P.cover.includes(k) && !pPeek.has(it.id+'|'+k)) ? `<td class="c-${k} cov"><button class="peekb" data-peek="${esc(it.id)}|${k}" aria-label="Show ${k==='he'?'the Hebrew':k==='tr'?'the pronunciation':'the meaning'}">show</button></td>` : `<td class="c-${k}">${pCell(it,k)}</td>`).join('')}</tr>`; }).join('')
+    || `<tr><td colspan="${cols.length+2}" class="pempty">No words match these filters.</td></tr>`;
+  const nd = rows.filter(it=>P.done[it.id]).length, all = Object.keys(P.done).length;
+  $('#pcount').textContent = `${rows.length} word${rows.length===1?'':'s'} shown · ${rows.length-nd} to learn · ${nd} done` + (all!==nd ? ` (${all} done in total)` : '');
+  $('#pmsg').textContent = pMsg;
+  $('#punt').textContent = pAsk ? `Really untick these ${nd}? Tap again` : 'Untick shown';
+  $('#punt').disabled = !nd; $('#pxls').disabled = !rows.length;
+  const act = [P.src==='book' && !P.chs.length ? 'workbook' : P.src==='out' ? 'outside workbook' : '', P.chs.length ? 'ch. '+P.chs.map(chLabel).join(', ') : '', P.types.map(t=>PTYPE[t].label.toLowerCase()).join(', '), P.status==='todo' ? 'to learn' : P.status==='done' ? 'done' : '', P.cover.length ? 'covering '+P.cover.length : ''].filter(Boolean);
+  $('#psum').textContent = act.length ? '· ' + act.join(' · ') : '';
+}
+function renderPControls(){
+  const chip = (on, attrs, label, cls) => `<button class="fchip${on?' on':''}${cls?' '+cls:''}" aria-pressed="${on}" ${attrs}>${label}</button>`;
+  $('#pctl').innerHTML =
+    `<div class="pgrp"><span class="plab">Words</span>${[['all','All'],['book','From workbook'],['out','Outside workbook']].map(([v,l])=>chip(P.src===v, `data-src="${v}"`, l)).join('')}</div>` +
+    `<div class="pgrp"><span class="plab">Chapters</span>${(DATA.book||[]).map((c,i)=>chip(P.chs.includes(i), `data-ch="${i}" title="${esc(c.title)}"`, `<span class="he">${esc(c.code)}</span>`)).join('')}</div>` +
+    `<div class="pgrp"><span class="plab">Type</span>${PTYPES.map(([v,l])=>chip(P.types.includes(v), `data-type="${v}"`, l)).join('')}</div>` +
+    `<div class="pgrp"><span class="plab">Status</span>${[['all','All'],['todo','To learn'],['done','Done']].map(([v,l])=>chip(P.status===v, `data-status="${v}"`, l)).join('')}</div>` +
+    `<div class="pgrp"><span class="plab">Columns</span>${PCOLS.map(([v,l])=>chip(!P.hide.includes(v), `data-col="${v}"`, l)).join('')}</div>` +
+    `<div class="pgrp"><span class="plab">Test yourself</span>${PCOVER.map(v=>chip(P.cover.includes(v), `data-cover="${v}"`, 'Cover '+PCOLS.find(c=>c[0]===v)[1].toLowerCase())).join('')}<span class="phint">tap “show” in a covered cell to peek</span></div>`;
+}
+function pChanged(){ pAsk = false; pMsg = ''; savePractice(); renderPControls(); renderPTable(); }
+function download(blob, name){ const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); }, 1500); }
+/* minimal .xlsx writer (a zip with stored entries) */
+const CRCT = (() => { const t = new Uint32Array(256); for(let n=0;n<256;n++){ let c=n; for(let k=0;k<8;k++) c = c&1 ? 0xEDB88320^(c>>>1) : c>>>1; t[n]=c>>>0; } return t; })();
+function crc32(u8){ let c = 0xFFFFFFFF; for(let i=0;i<u8.length;i++) c = CRCT[(c^u8[i])&0xFF]^(c>>>8); return (c^0xFFFFFFFF)>>>0; }
+function zipStore(files){
+  const enc = new TextEncoder(), parts = [], central = []; let off = 0;
+  files.forEach(([name, text]) => {
+    const nb = enc.encode(name), data = enc.encode(text), crc = crc32(data);
+    const l = new DataView(new ArrayBuffer(30)); l.setUint32(0,0x04034b50,true); l.setUint16(4,20,true); l.setUint16(6,0x0800,true); l.setUint16(8,0,true); l.setUint16(10,0,true); l.setUint16(12,0x21,true);
+    l.setUint32(14,crc,true); l.setUint32(18,data.length,true); l.setUint32(22,data.length,true); l.setUint16(26,nb.length,true); l.setUint16(28,0,true);
+    const c = new DataView(new ArrayBuffer(46)); c.setUint32(0,0x02014b50,true); c.setUint16(4,20,true); c.setUint16(6,20,true); c.setUint16(8,0x0800,true); c.setUint16(10,0,true); c.setUint16(12,0,true); c.setUint16(14,0x21,true);
+    c.setUint32(16,crc,true); c.setUint32(20,data.length,true); c.setUint32(24,data.length,true); c.setUint16(28,nb.length,true); c.setUint32(42,off,true);
+    parts.push(l.buffer, nb, data); central.push(c.buffer, nb); off += 30 + nb.length + data.length;
+  });
+  const csize = central.reduce((n,p)=>n+(p.byteLength), 0);
+  const e = new DataView(new ArrayBuffer(22)); e.setUint32(0,0x06054b50,true); e.setUint16(8,files.length,true); e.setUint16(10,files.length,true); e.setUint32(12,csize,true); e.setUint32(16,off,true);
+  return new Blob([...parts, ...central, e.buffer], {type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+}
+function makeXlsx(head, rows, widths){
+  const x = s => String(s==null?'':s).replace(/[&<>]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g,'');
+  const colName = i => { let s=''; i++; while(i>0){ s = String.fromCharCode(65+(i-1)%26)+s; i = Math.floor((i-1)/26); } return s; };
+  const rowXml = (cells, r, st) => `<row r="${r}">${cells.map((v,i)=> v==='' ? '' : `<c r="${colName(i)}${r}" t="inlineStr"${st?` s="${st}"`:''}><is><t xml:space="preserve">${x(v)}</t></is></c>`).join('')}</row>`;
+  const X = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n', M = 'http://schemas.openxmlformats.org/spreadsheetml/2006/main', R = 'http://schemas.openxmlformats.org/officeDocument/2006/relationships', PK = 'http://schemas.openxmlformats.org/package/2006/';
+  const sheet = `${X}<worksheet xmlns="${M}"><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><cols>${widths.map((w,i)=>`<col min="${i+1}" max="${i+1}" width="${w}" customWidth="1"/>`).join('')}</cols><sheetData>${rowXml(head,1,1)}${rows.map((r,i)=>rowXml(r,i+2,0)).join('')}</sheetData><autoFilter ref="A1:${colName(head.length-1)}${rows.length+1}"/></worksheet>`;
+  return zipStore([
+    ['[Content_Types].xml', `${X}<Types xmlns="${PK}content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>`],
+    ['_rels/.rels', `${X}<Relationships xmlns="${PK}relationships"><Relationship Id="rId1" Type="${R}/officeDocument" Target="xl/workbook.xml"/></Relationships>`],
+    ['xl/workbook.xml', `${X}<workbook xmlns="${M}" xmlns:r="${R}"><sheets><sheet name="Practice" sheetId="1" r:id="rId1"/></sheets></workbook>`],
+    ['xl/_rels/workbook.xml.rels', `${X}<Relationships xmlns="${PK}relationships"><Relationship Id="rId1" Type="${R}/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="${R}/styles" Target="styles.xml"/></Relationships>`],
+    ['xl/styles.xml', `${X}<styleSheet xmlns="${M}"><fonts count="2"><font><sz val="11"/><name val="Arial"/></font><font><b/><sz val="11"/><name val="Arial"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="2"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/></cellXfs></styleSheet>`],
+    ['xl/worksheets/sheet1.xml', sheet],
+  ]);
+}
+function pExport(){
+  const rows = pRows(), today = new Date().toISOString().slice(0,10);
+  const data = rows.map(it => [P.done[it.id] ? '✓' : '', ...PCOLS.map(c => pText(it, c[0]))]);
+  download(makeXlsx(['Done', ...PCOLS.map(c=>c[1])], data, [7,22,22,40,14,40,10,14]), `milim-practice-${today}.xlsx`);
+  pMsg = `Exported ${rows.length} word${rows.length===1?'':'s'} to an Excel file.`; $('#pmsg').textContent = pMsg;
+}
+function viewPractice(){
+  main.innerHTML = `<h1>Practice</h1><p class="lede">Tick a word once you know it: it fades and sinks to the bottom, so the words you still find hard stay on top. Your ticks are saved in this browser, on this device.</p>
+    <input id="pq" type="search" placeholder="Filter by English, pronunciation or Hebrew" aria-label="Filter the practice table" value="${esc(P.q)}">
+    <details id="pdet"${P.open?' open':''}><summary>Filters, columns and test mode <span id="psum"></span></summary><div id="pctl"></div></details>
+    <div class="pacts"><b id="pcount" aria-live="polite"></b><span class="psp"></span>
+      <button class="btn" id="pxls" title="Download the words shown below as an Excel file">Export to Excel</button><button class="btn" id="psave" title="Download your ticks as a file">Save progress</button><button class="btn" id="pload" title="Add the ticks from a saved progress file">Load progress</button><button class="btn" id="punt">Untick the words shown</button>
+      <input type="file" id="pfile" accept=".json,application/json" hidden></div>
+    <p id="pmsg" class="pmsg" aria-live="polite"></p>
+    <div class="twrap"><table class="ptable"><thead id="phead"></thead><tbody id="pbody"></tbody></table></div>`;
+  renderPControls(); renderPTable();
+  $('#pdet').addEventListener('toggle', e => { P.open = e.target.open; savePractice(); });
+  let t = 0;
+  $('#pq').addEventListener('input', e => { P.q = e.target.value; clearTimeout(t); t = setTimeout(() => { pAsk = false; savePractice(); renderPTable(); }, 120); });
+  $('#pctl').addEventListener('click', e => {
+    const b = e.target.closest('button'); if(!b) return; const d = b.dataset, tog = (arr, v) => { const i = arr.indexOf(v); i<0 ? arr.push(v) : arr.splice(i,1); };
+    if(d.src){ P.src = d.src; if(d.src!=='book') P.chs = []; }
+    else if(d.ch){ tog(P.chs, +d.ch); if(P.chs.length) P.src = 'book'; }
+    else if(d.type) tog(P.types, d.type);
+    else if(d.status) P.status = d.status;
+    else if(d.col) tog(P.hide, d.col);
+    else if(d.cover){ tog(P.cover, d.cover); pPeek.clear(); }
+    else return;
+    pChanged();
+  });
+  $('#phead').addEventListener('click', e => {
+    const b = e.target.closest('[data-sort]'); if(!b) return; const k = b.dataset.sort;
+    if(P.sort!==k){ P.sort = k; P.dir = 1; } else if(P.dir===1) P.dir = -1; else { P.sort = null; P.dir = 1; }
+    pAsk = false; savePractice(); renderPTable();
+    const nb = document.querySelector(`#phead [data-sort="${k}"]`); if(nb) nb.focus();
+  });
+  $('#pbody').addEventListener('change', e => {
+    const c = e.target.closest('input[type=checkbox]'); if(!c) return;
+    if(c.checked) P.done[c.dataset.id] = Date.now(); else delete P.done[c.dataset.id];
+    pAsk = false; pMsg = savePractice() ? '' : 'Couldn’t save on this device (storage is blocked or full). Use “Save progress” to keep your ticks.'; renderPTable();
+  });
+  $('#pbody').addEventListener('click', e => { const b = e.target.closest('[data-peek]'); if(!b) return; pPeek.add(b.dataset.peek); renderPTable(); });
+  $('#pxls').addEventListener('click', pExport);
+  $('#psave').addEventListener('click', () => {
+    const n = Object.keys(P.done).length;
+    download(new Blob([JSON.stringify({app:'milim', kind:'practice-progress', version:1, saved:new Date().toISOString(), done:P.done}, null, 1)], {type:'application/json'}), `milim-progress-${new Date().toISOString().slice(0,10)}.json`);
+    pMsg = `Saved a progress file with ${n} tick${n===1?'':'s'}. Open it with “Load progress” on another device.`; $('#pmsg').textContent = pMsg;
+  });
+  $('#pload').addEventListener('click', () => $('#pfile').click());
+  $('#pfile').addEventListener('change', e => {
+    const f = e.target.files[0]; if(!f) return; const rd = new FileReader();
+    rd.onload = () => { let n = 0;
+      try { const j = JSON.parse(rd.result); if(!j || j.app!=='milim' || typeof j.done!=='object') throw 0;
+        Object.entries(j.done).forEach(([k,v]) => { if(!P.done[k]){ P.done[k] = +v || Date.now(); n++; } });
+        savePractice(); pMsg = `Loaded the file: ${n} new tick${n===1?'':'s'} added to the ones already here.`;
+      } catch(err){ pMsg = 'That file isn’t a Milim progress file, so nothing was changed.'; }
+      e.target.value = ''; renderPTable(); };
+    rd.readAsText(f);
+  });
+  $('#punt').addEventListener('click', () => {
+    if(!pAsk){ pAsk = true; renderPTable(); return; }
+    let n = 0; pRows().forEach(it => { if(P.done[it.id]){ delete P.done[it.id]; n++; } });
+    pAsk = false; savePractice(); pMsg = `Unticked ${n} word${n===1?'':'s'}.`; renderPTable();
+  });
 }
 
 /* voice panel */
@@ -720,6 +970,7 @@ function route(){
   else if(SECTIONS[h]) viewList(h);
   else if(h==='reading') viewReading();
   else if(h==='book') viewBook();
+  else if(h==='practice') viewPractice();
   else if(/^book-\d+$/.test(h)) viewBookChapter(+h.slice(5));
   else if(h.startsWith('w-')) viewEntry(h.slice(2));
   else if(h.startsWith('t-')) viewText(h.slice(2));
